@@ -1,0 +1,15 @@
+Días trabajados — sitio web estático
+
+Contenido:
+  index.html            la app completa (HTML, CSS y JS en un solo archivo)
+  manifest.webmanifest  permite instalarla como app en el teléfono
+  sw.js                 hace que funcione sin conexión
+  icons/                iconos de la app
+
+Cómo publicarlo (gratis):
+  - Netlify Drop: arrastra esta carpeta a https://app.netlify.com/drop
+  - Cloudflare Pages / Vercel / GitHub Pages: sube la carpeta tal cual.
+Debe servirse por HTTPS (todos los servicios de arriba lo hacen).
+
+Los datos de cada persona se guardan en su propio navegador, sin cuentas.
+Desde la pestaña Resumen se puede exportar e importar una copia en JSON.
